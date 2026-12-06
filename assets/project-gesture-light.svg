@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 218" width="432" height="218" role="img" aria-label="Hand Gesture Recognition YOLOv5 repository">
+  <title>Hand Gesture Recognition YOLOv5 repository</title>
+  <style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.tnum { font-variant-numeric: tabular-nums; }
+  </style>
+  <defs>
+    <clipPath id="pClip">
+      <rect x="0.5" y="0.5" width="431" height="217" rx="14.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="431" height="217" rx="15" fill="#FFFFFF" stroke="#E2E5EB" stroke-width="1"/>
+  <rect x="0" y="0" width="432" height="3" fill="#7D293E" clip-path="url(#pClip)" opacity="0.88"/>
+
+  <!-- Top row: category badge + year + link cue -->
+  <rect x="18.0" y="17.0" width="113.3" height="20.0" rx="6.0" fill="#F6EAEF" stroke="#7D293E" stroke-opacity="0.28" stroke-width="0.9"/><text x="74.7" y="29.9" text-anchor="middle" class="mono" font-size="8.6" font-weight="600" fill="#7D293E">PUBLISHED RESEARCH</text>
+  <text x="140.3" y="30.2" class="mono tnum" font-size="9.5" font-weight="500" fill="#5B6270">2025</text>
+  <rect x="389" y="15" width="25" height="25" rx="7.5" fill="#EEF1F6" stroke="#E2E5EB" stroke-width="0.9"/>
+  <text x="401.5" y="31.3" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#7D293E">↗</text>
+
+  <!-- Title & 1-line description -->
+  <text x="18" y="61" class="sans" font-size="16.2" font-weight="700" letter-spacing="-0.3" fill="#141619">Hand Gesture Recognition</text>
+  <text x="18" y="80" class="sans" font-size="11.7" fill="#474E5C">Touchless workstation control powered by real-time YOLOv5.</text>
+
+  <!-- Inset schematic container -->
+  <rect x="18" y="94" width="396" height="72" rx="10" fill="#F4F6FA" stroke="#E2E5EB" stroke-width="0.9"/>
+  <rect x="30" y="104" width="122" height="52" rx="7" fill="#FFFFFF" stroke="#C9D0DB" stroke-width="0.9"/>
+  <!-- Corner-bracket YOLOv5 detection reticle -->
+  <g fill="none" stroke="#7D293E" stroke-width="1.6" stroke-linecap="round">
+    <path d="M44 122v-6h6"/>
+    <path d="M92 116h6v6"/>
+    <path d="M44 140v6h6"/>
+    <path d="M92 146h6v-6"/>
+  </g>
+  <!-- Stylized 5-point hand gesture landmarks -->
+  <g stroke="#1B4D7E" stroke-width="1.2" stroke-linecap="round">
+    <line x1="71" y1="138" x2="60" y2="130"/>
+    <line x1="71" y1="138" x2="66" y2="123"/>
+    <line x1="71" y1="138" x2="72" y2="121"/>
+    <line x1="71" y1="138" x2="78" y2="124"/>
+    <line x1="71" y1="138" x2="83" y2="129"/>
+  </g>
+  <circle cx="71" cy="138" r="2.6" fill="#7D293E"/>
+  <circle cx="60" cy="130" r="1.7" fill="#1B4D7E"/>
+  <circle cx="66" cy="123" r="1.7" fill="#1B4D7E"/>
+  <circle cx="72" cy="121" r="1.7" fill="#1B4D7E"/>
+  <circle cx="78" cy="124" r="1.7" fill="#1B4D7E"/>
+  <circle cx="83" cy="129" r="1.7" fill="#1B4D7E"/>
+  <rect x="106" y="115" width="36" height="15" rx="4" fill="#E6F4EE"/>
+  <text x="124" y="125.5" text-anchor="middle" class="mono tnum" font-size="8.2" font-weight="600" fill="#13734F">0.96</text>
+  <text x="124" y="143" text-anchor="middle" class="mono" font-size="7.6" fill="#5B6270">LIVE</text>
+  <text x="124" y="151" text-anchor="middle" class="mono" font-size="7.2" fill="#5B6270">WEBCAM</text>
+
+  <line x1="156.0" y1="130.0" x2="174.0" y2="130.0" stroke="#7D293E" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M172.5 126.8 L178.0 130.0 L172.5 133.2" fill="none" stroke="#7D293E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- OS Controls matrix -->
+  <rect x="182" y="104" width="220" height="52" rx="7" fill="#FFFFFF" stroke="#C9D0DB" stroke-width="0.9"/>
+  <text x="195" y="120" class="sans" font-size="10.2" font-weight="700" fill="#141619">10 Real-Time OS Commands</text>
+  <text x="195" y="135.5" class="mono" font-size="8.3" fill="#474E5C">Audio · Brightness · Media</text>
+  <text x="195" y="148.5" class="mono" font-size="8.3" fill="#7D293E">Voice Wake · Safe Power Guard</text>
+
+  <!-- Stack tags -->
+  <rect x="18.0" y="180.0" width="50.7" height="21.0" rx="6.0" fill="#EEF1F6" stroke="#E2E5EB" stroke-width="1"/><text x="43.4" y="193.6" text-anchor="middle" class="mono" font-size="9.1" font-weight="500" fill="#474E5C">YOLOv5</text>
+  <rect x="75.2" y="180.0" width="56.4" height="21.0" rx="6.0" fill="#EEF1F6" stroke="#E2E5EB" stroke-width="1"/><text x="103.4" y="193.6" text-anchor="middle" class="mono" font-size="9.1" font-weight="500" fill="#474E5C">PyTorch</text>
+  <rect x="138.1" y="180.0" width="50.7" height="21.0" rx="6.0" fill="#EEF1F6" stroke="#E2E5EB" stroke-width="1"/><text x="163.4" y="193.6" text-anchor="middle" class="mono" font-size="9.1" font-weight="500" fill="#474E5C">OpenCV</text>
+  <rect x="195.3" y="180.0" width="73.8" height="21.0" rx="6.0" fill="#EEF1F6" stroke="#E2E5EB" stroke-width="1"/><text x="232.2" y="193.6" text-anchor="middle" class="mono" font-size="9.1" font-weight="500" fill="#474E5C">TensorFlow</text>
+</svg>

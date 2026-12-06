@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 30" width="880" height="30" role="img" aria-label="Selected Work Section Header">
+  <title>Selected Work Section Header</title>
+  <style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.tnum { font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="0" y="6.0" width="24.0" height="18" rx="5" fill="#162842" stroke="#253042" stroke-width="0.9"/>
+  <text x="12.0" y="18.6" text-anchor="middle" class="mono tnum" font-size="9.5" font-weight="600" fill="#5B9BF0">02</text>
+  <text x="34.0" y="18.6" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#F0F3F8">SELECTED WORK</text>
+  <line x1="144.4" y1="15.0" x2="707.2" y2="15.0" stroke="#253042" stroke-width="1"/>
+  <text x="880.0" y="18.5" text-anchor="end" class="mono" font-size="9.8" fill="#7D889C">Click any card to inspect</text>
+</svg>

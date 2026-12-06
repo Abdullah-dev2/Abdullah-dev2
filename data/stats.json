@@ -1,0 +1,101 @@
+{
+  "username": "Abdullah-dev2",
+  "synced_date": "2026-12-06",
+  "total_contributions": 476,
+  "active_days": 94,
+  "public_projects": 6,
+  "peak_month": {
+    "key": "2026-06",
+    "label": "Jun",
+    "count": 119
+  },
+  "monthly_contributions": [
+    {
+      "key": "2026-01",
+      "label": "Jan",
+      "count": 0
+    },
+    {
+      "key": "2026-02",
+      "label": "Feb",
+      "count": 0
+    },
+    {
+      "key": "2026-03",
+      "label": "Mar",
+      "count": 0
+    },
+    {
+      "key": "2026-04",
+      "label": "Apr",
+      "count": 2
+    },
+    {
+      "key": "2026-05",
+      "label": "May",
+      "count": 14
+    },
+    {
+      "key": "2026-06",
+      "label": "Jun",
+      "count": 119
+    },
+    {
+      "key": "2026-07",
+      "label": "Jul",
+      "count": 80
+    },
+    {
+      "key": "2026-08",
+      "label": "Aug",
+      "count": 58
+    },
+    {
+      "key": "2026-09",
+      "label": "Sep",
+      "count": 29
+    },
+    {
+      "key": "2026-10",
+      "label": "Oct",
+      "count": 97
+    },
+    {
+      "key": "2026-11",
+      "label": "Nov",
+      "count": 42
+    },
+    {
+      "key": "2026-12",
+      "label": "Dec",
+      "count": 20
+    }
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 471180,
+      "percent": 53.0
+    },
+    {
+      "name": "Python",
+      "bytes": 252209,
+      "percent": 28.4
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 80199,
+      "percent": 9.0
+    },
+    {
+      "name": "CSS",
+      "bytes": 32779,
+      "percent": 3.7
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 26131,
+      "percent": 2.9
+    }
+  ]
+}

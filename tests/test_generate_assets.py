@@ -162,5 +162,71 @@ class TestGithubStats(unittest.TestCase):
         self.assertEqual(loaded, stats)
 
 
+class TestGenerateAssets(unittest.TestCase):
+    def test_generate_all_outputs_30_valid_camo_safe_svgs(self) -> None:
+        from scripts.generate_assets import ASSET_NAMES, generate_all
+        from scripts.github_stats import aggregate_stats
+
+        self.assertEqual(len(ASSET_NAMES), 15)
+        stats = aggregate_stats(SAMPLE_GRAPHQL_PAYLOAD, username="Abdullah-dev2", synced_date="2026-12-06")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            paths = generate_all(stats, out_dir)
+            self.assertEqual(len(paths), 30)
+
+            for base in ASSET_NAMES:
+                for mode in ("light", "dark"):
+                    svg_path = out_dir / f"{base}-{mode}.svg"
+                    self.assertTrue(svg_path.exists(), f"Missing {svg_path.name}")
+                    raw = svg_path.read_text(encoding="utf-8")
+
+                    root = ET.fromstring(raw)
+                    self.assertTrue(root.tag.endswith("svg"))
+                    self.assertIn("viewBox", root.attrib)
+                    self.assertIn("width", root.attrib)
+                    self.assertIn("height", root.attrib)
+                    self.assertEqual(root.attrib.get("role"), "img")
+                    self.assertIn("<title>", raw)
+
+                    lower = raw.lower()
+                    self.assertNotIn("<script", lower, svg_path.name)
+                    self.assertNotIn("<foreignobject", lower, svg_path.name)
+                    self.assertNotIn("@import", lower, svg_path.name)
+                    self.assertNotIn("<image", lower, svg_path.name)
+                    self.assertNotIn("xlink:href", lower, svg_path.name)
+                    self.assertNotIn("&amp;amp;", lower, svg_path.name)
+                    self.assertIsNone(re.search(r"url\(\s*['\"]?https?:", lower), svg_path.name)
+
+                    if base in ("hero", "telemetry"):
+                        self.assertIn("prefers-reduced-motion: reduce", raw, svg_path.name)
+
+            telemetry_raw = (out_dir / "telemetry-dark.svg").read_text(encoding="utf-8")
+            self.assertIn("474", telemetry_raw)
+            self.assertIn("2026-12-06", telemetry_raw)
+            self.assertIn("TypeScript", telemetry_raw)
+            self.assertNotIn("secret-private-game", telemetry_raw)
+            self.assertNotIn("Lua", telemetry_raw)
+
+
+class TestReadmeAssetLinks(unittest.TestCase):
+    def test_every_readme_svg_reference_exists_with_light_and_dark_pair(self) -> None:
+        readme_path = ROOT / "README.md"
+        self.assertTrue(readme_path.exists(), "README.md must exist")
+        text = readme_path.read_text(encoding="utf-8")
+
+        refs = set(re.findall(r"\./assets/([a-z0-9-]+-(?:light|dark)\.svg)", text))
+        self.assertGreaterEqual(len(refs), 30, "Expected all 15 light/dark SVG pairs in README.md")
+
+        for filename in sorted(refs):
+            self.assertTrue((ROOT / "assets" / filename).exists(), f"Missing referenced asset: {filename}")
+            if filename.endswith("-light.svg"):
+                sibling = filename.replace("-light.svg", "-dark.svg")
+                self.assertIn(sibling, refs, f"Missing dark-mode pair in README.md for {filename}")
+            else:
+                sibling = filename.replace("-dark.svg", "-light.svg")
+                self.assertIn(sibling, refs, f"Missing light-mode pair in README.md for {filename}")
+
+
 if __name__ == "__main__":
     unittest.main()

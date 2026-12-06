@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 66" width="880" height="66" role="img" aria-label="Abdullah Hussien — Portfolio Footer">
+  <title>Abdullah Hussien — Portfolio Footer</title>
+  <style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.tnum { font-variant-numeric: tabular-nums; }
+  </style>
+  <defs>
+    <linearGradient id="footMono" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D7E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="4.5" width="879" height="57" rx="14" fill="#131820" stroke="#253042" stroke-width="1"/>
+  <rect x="20.0" y="18.0" width="30.0" height="30.0" rx="8.1" fill="url(#footMono)"/>
+  <rect x="20.5" y="18.5" width="29.0" height="29.0" rx="7.6" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="32.9" y="39.0" text-anchor="middle" class="sans" font-size="16.8" font-weight="800" fill="#FFFFFF">A</text>
+  <circle cx="42.2" cy="38.1" r="2.6" fill="#34D399"/>
+  <text x="62" y="31.5" class="sans" font-size="12.6" font-weight="700" fill="#F0F3F8">Building fast, well-tested AI systems.</text>
+  <text x="62" y="45.8" class="mono" font-size="9.2" fill="#7D889C">abdullahhussien200377@gmail.com · Cairo, Egypt</text>
+  <rect x="692" y="19" width="168" height="28" rx="8" fill="#162842" stroke="#5B9BF0" stroke-opacity="0.28" stroke-width="0.9"/>
+  <text x="776" y="36.5" text-anchor="middle" class="mono" font-size="10.0" font-weight="600" fill="#5B9BF0">abdullahhussien.me ↗</text>
+</svg>
