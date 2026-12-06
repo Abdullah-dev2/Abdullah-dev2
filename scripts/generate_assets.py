@@ -73,6 +73,9 @@ def render_hero(t: Theme) -> str:
     defs = f"""    <clipPath id="heroClip">
       <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="17.5"/>
     </clipPath>
+    <clipPath id="heroUpperClip">
+      <rect x="1" y="1" width="{w - 2}" height="208.5" rx="0"/>
+    </clipPath>
     <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t.surface}"/>
       <stop offset="100%" stop-color="{t.canvas}"/>
@@ -117,7 +120,7 @@ def render_hero(t: Theme) -> str:
 
     css = """    .flow-a { stroke-dasharray: 90 220; animation: dashA 11s linear infinite; }
     .flow-b { stroke-dasharray: 64 260; animation: dashB 14s linear infinite; }
-    .beacon-ring { transform-origin: 604px 44px; animation: beacon 2.8s ease-out infinite; }
+    .beacon-ring { transform-origin: 638px 44px; animation: beacon 2.8s ease-out infinite; }
     .node-a { animation: breathe 4.2s ease-in-out infinite; }
     .node-b { animation: breathe 5.4s ease-in-out 1.2s infinite; }
     .node-c { animation: breathe 4.8s ease-in-out 2.3s infinite; }
@@ -133,10 +136,10 @@ def render_hero(t: Theme) -> str:
       50% { opacity: 0.42; }
     }"""
 
-    # Fluid-ink inspired harmonic curves (right hemisphere, leaving left text pristine)
-    path_1 = "M 488 268 C 548 188, 616 208, 684 144 C 742 88, 804 118, 896 42"
-    path_2 = "M 526 272 C 594 214, 650 162, 722 156 C 788 150, 826 104, 898 76"
-    path_3 = "M 556 268 C 612 152, 704 134, 756 96 C 804 60, 846 72, 898 20"
+    # Fluid-ink inspired harmonic curves (right hemisphere, clipped above bottom bar)
+    path_1 = "M 538 228 C 588 176, 642 192, 698 138 C 752 86, 810 114, 896 40"
+    path_2 = "M 572 232 C 626 192, 674 156, 738 150 C 796 144, 834 102, 898 74"
+    path_3 = "M 594 228 C 642 146, 718 128, 766 92 C 812 58, 850 70, 898 20"
 
     pill_stroke_op = "0.28" if t.mode == "light" else "0.38"
     node_fill = t.surface
@@ -147,49 +150,51 @@ def render_hero(t: Theme) -> str:
     <rect x="0" y="0" width="{w}" height="{h}" fill="url(#glowBurgundy)"/>
     <rect x="0" y="0" width="{w}" height="2.5" fill="url(#topHairline)"/>
 
-    <!-- Masked precision coordinate grid -->
-    <g mask="url(#gridMask)" opacity="{grid_op}">
+    <!-- Masked precision coordinate grid & ribbons kept cleanly above bottom divider -->
+    <g clip-path="url(#heroUpperClip)">
+      <g mask="url(#gridMask)" opacity="{grid_op}">
 {chr(10).join(grid_lines)}
 {crosshairs}
-    </g>
+      </g>
 
-    <!-- Soft fluid-ink ambient ribbons echoing abdullahhussien.me -->
-    <path d="{path_1}" fill="none" stroke="{t.hero_ribbon_1}" stroke-opacity="{rib_soft_op}" stroke-width="26" stroke-linecap="round"/>
-    <path d="{path_2}" fill="none" stroke="{t.hero_ribbon_3}" stroke-opacity="{"0.08" if t.mode == "light" else "0.11"}" stroke-width="18" stroke-linecap="round"/>
+      <!-- Soft fluid-ink ambient ribbons echoing abdullahhussien.me -->
+      <path d="{path_1}" fill="none" stroke="{t.hero_ribbon_1}" stroke-opacity="{rib_soft_op}" stroke-width="24" stroke-linecap="round"/>
+      <path d="{path_2}" fill="none" stroke="{t.hero_ribbon_3}" stroke-opacity="{"0.08" if t.mode == "light" else "0.11"}" stroke-width="17" stroke-linecap="round"/>
 
-    <!-- Fine structural spline curves -->
-    <path d="{path_1}" fill="none" stroke="url(#ribGrad1)" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="{path_2}" fill="none" stroke="url(#ribGrad2)" stroke-width="1.3" stroke-linecap="round"/>
-    <path d="{path_3}" fill="none" stroke="{t.cobalt}" stroke-opacity="{"0.18" if t.mode == "light" else "0.28"}" stroke-width="1" stroke-dasharray="3 5"/>
+      <!-- Fine structural spline curves -->
+      <path d="{path_1}" fill="none" stroke="url(#ribGrad1)" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="{path_2}" fill="none" stroke="url(#ribGrad2)" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="{path_3}" fill="none" stroke="{t.cobalt}" stroke-opacity="{"0.18" if t.mode == "light" else "0.28"}" stroke-width="1" stroke-dasharray="3 5"/>
 
-    <!-- Animated signal pulses travelling along curves -->
-    <path d="{path_1}" fill="none" stroke="{t.cobalt_bright}" stroke-width="2.2" stroke-linecap="round" opacity="0.82" class="flow-a"/>
-    <path d="{path_2}" fill="none" stroke="{t.emerald}" stroke-width="1.8" stroke-linecap="round" opacity="0.72" class="flow-b"/>
+      <!-- Animated signal pulses travelling along curves -->
+      <path d="{path_1}" fill="none" stroke="{t.cobalt_bright}" stroke-width="2.2" stroke-linecap="round" opacity="0.82" class="flow-a"/>
+      <path d="{path_2}" fill="none" stroke="{t.emerald}" stroke-width="1.8" stroke-linecap="round" opacity="0.72" class="flow-b"/>
 
-    <!-- Embedding manifold triangulation & orbital nodes -->
-    <g stroke="{t.cobalt}" stroke-opacity="{"0.20" if t.mode == "light" else "0.30"}" stroke-width="0.9" stroke-dasharray="2 3">
-      <line x1="646" y1="171" x2="716" y2="122"/>
-      <line x1="716" y1="122" x2="778" y2="146"/>
-      <line x1="716" y1="122" x2="758" y2="94"/>
-      <line x1="778" y1="146" x2="824" y2="92"/>
-      <line x1="646" y1="171" x2="704" y2="160"/>
-      <line x1="704" y1="160" x2="778" y2="146"/>
+      <!-- Embedding manifold triangulation & orbital nodes -->
+      <g stroke="{t.cobalt}" stroke-opacity="{"0.20" if t.mode == "light" else "0.30"}" stroke-width="0.9" stroke-dasharray="2 3">
+        <line x1="658" y1="166" x2="722" y2="119"/>
+        <line x1="722" y1="119" x2="782" y2="143"/>
+        <line x1="722" y1="119" x2="764" y2="91"/>
+        <line x1="782" y1="143" x2="826" y2="90"/>
+        <line x1="658" y1="166" x2="712" y2="155"/>
+        <line x1="712" y1="155" x2="782" y2="143"/>
+      </g>
+      <g class="node-a">
+        <circle cx="722" cy="119" r="9" fill="{t.cobalt}" fill-opacity="0.10"/>
+        <circle cx="722" cy="119" r="3.8" fill="{node_fill}" stroke="{t.cobalt}" stroke-width="1.8"/>
+      </g>
+      <g class="node-b">
+        <circle cx="782" cy="143" r="7.5" fill="{t.emerald}" fill-opacity="0.12"/>
+        <circle cx="782" cy="143" r="3.2" fill="{node_fill}" stroke="{t.emerald}" stroke-width="1.6"/>
+      </g>
+      <g class="node-c">
+        <circle cx="658" cy="166" r="7" fill="{t.burgundy}" fill-opacity="0.12"/>
+        <circle cx="658" cy="166" r="3.1" fill="{node_fill}" stroke="{t.burgundy}" stroke-width="1.6"/>
+      </g>
+      <circle cx="764" cy="91" r="2.6" fill="{t.cobalt}" opacity="0.65"/>
+      <circle cx="826" cy="90" r="2.8" fill="{t.emerald}" opacity="0.72"/>
+      <circle cx="712" cy="155" r="2.4" fill="{t.burgundy}" opacity="0.58"/>
     </g>
-    <g class="node-a">
-      <circle cx="716" cy="122" r="9" fill="{t.cobalt}" fill-opacity="0.10"/>
-      <circle cx="716" cy="122" r="3.8" fill="{node_fill}" stroke="{t.cobalt}" stroke-width="1.8"/>
-    </g>
-    <g class="node-b">
-      <circle cx="778" cy="146" r="7.5" fill="{t.emerald}" fill-opacity="0.12"/>
-      <circle cx="778" cy="146" r="3.2" fill="{node_fill}" stroke="{t.emerald}" stroke-width="1.6"/>
-    </g>
-    <g class="node-c">
-      <circle cx="646" cy="171" r="7" fill="{t.burgundy}" fill-opacity="0.12"/>
-      <circle cx="646" cy="171" r="3.1" fill="{node_fill}" stroke="{t.burgundy}" stroke-width="1.6"/>
-    </g>
-    <circle cx="758" cy="94" r="2.6" fill="{t.cobalt}" opacity="0.65"/>
-    <circle cx="824" cy="92" r="2.8" fill="{t.emerald}" opacity="0.72"/>
-    <circle cx="704" cy="160" r="2.4" fill="{t.burgundy}" opacity="0.58"/>
   </g>
 
   <!-- Top bar: Monogram + Identity Eyebrow -->
@@ -197,11 +202,11 @@ def render_hero(t: Theme) -> str:
   <text x="82" y="41.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.95" fill="{t.cobalt}">AI ENGINEER · ADWAT</text>
   <text x="82" y="56" class="mono" font-size="9.5" font-weight="500" letter-spacing="0.6" fill="{t.ink_muted}">CAIRO, EGYPT</text>
 
-  <!-- Top-right Availability Beacon Pill -->
-  <rect x="588" y="30" width="258" height="28" rx="14" fill="{t.emerald_soft}" stroke="{t.emerald}" stroke-opacity="{pill_stroke_op}" stroke-width="1"/>
-  <circle cx="604" cy="44" r="3.4" fill="{t.emerald}" class="beacon-ring"/>
-  <circle cx="604" cy="44" r="3.4" fill="{t.emerald}"/>
-  <text x="615.5" y="47.6" class="sans" font-size="10.8" font-weight="600" fill="{t.emerald}">Open to remote, hybrid &amp; relocation</text>
+  <!-- Top-right Availability Beacon Pill (balanced horizontal padding) -->
+  <rect x="622" y="30" width="224" height="28" rx="14" fill="{t.emerald_soft}" stroke="{t.emerald}" stroke-opacity="{pill_stroke_op}" stroke-width="1"/>
+  <circle cx="638" cy="44" r="3.4" fill="{t.emerald}" class="beacon-ring"/>
+  <circle cx="638" cy="44" r="3.4" fill="{t.emerald}"/>
+  <text x="649.5" y="47.6" class="sans" font-size="10.8" font-weight="600" fill="{t.emerald}">Open to remote, hybrid &amp; relocation</text>
 
   <!-- Primary Typography -->
   <text x="34" y="126" class="sans" font-size="42" font-weight="800" letter-spacing="-1.25" fill="{t.ink}">Abdullah Hussien</text>
@@ -253,7 +258,7 @@ def render_pill(t: Theme, kind: str) -> str:
 {icon}
   <text x="39" y="23" class="sans" font-size="11.8" font-weight="600" fill="{t.primary_pill_text}">Portfolio</text>
   <text x="95" y="22.8" class="mono" font-size="10.3" font-weight="500" fill="#FFFFFF" fill-opacity="0.78">· abdullahhussien.me</text>
-  <text x="224" y="22.8" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="{t.mono_dot}">↗</text>"""
+  <text x="224" y="22.8" text-anchor="end" class="sans" font-size="11.5" font-weight="700" fill="{"#FFFFFF" if t.mode == "dark" else t.mono_dot}">↗</text>"""
         return svg_document(w, h, "Visit Portfolio — abdullahhussien.me", body, defs=defs)
 
     specs: dict[str, tuple[int, str, str, str]] = {
@@ -405,8 +410,8 @@ def render_impact(t: Theme) -> str:
 # 4. Selected Work Header (880 x 30) + 4 Bento Project Cards (432 x 218)
 # ---------------------------------------------------------------------------
 def render_section_work(t: Theme) -> str:
-    w, h = 880, 30
-    body = section_header(t, "02", "SELECTED WORK", "Click any card to inspect", width=w, y=6)
+    w, h = 880, 22
+    body = section_header(t, "02", "SELECTED WORK", "Click any card to inspect", width=w, y=2)
     return svg_document(w, h, "Selected Work Section Header", body)
 
 
@@ -549,14 +554,14 @@ def render_project_seazera(t: Theme) -> str:
 def render_project_anibot(t: Theme) -> str:
     diagram = "\n".join(
         [
-            _node_box(t, 30, 104, 108, 36, "Extract", "JSON prefs", t.cobalt),
-            _arrow(140, 160, 122, t.emerald),
-            _node_box(t, 162, 104, 108, 36, "Fetch", "Jikan API", t.emerald),
-            _arrow(272, 292, 122, t.emerald),
-            _node_box(t, 294, 104, 108, 36, "Synthesize", "AniBot UI", t.cobalt),
-            f'  <path d="M 192 140 C 192 153, 240 153, 240 140" fill="none" stroke="{t.emerald}" '
-            f'stroke-opacity="0.7" stroke-width="1.1" stroke-dasharray="2.5 2.5"/>',
-            f'  <text x="216" y="159" text-anchor="middle" class="mono" font-size="8.2" fill="{t.ink_muted}">'
+            _node_box(t, 30, 102, 108, 34, "Extract", "JSON prefs", t.cobalt),
+            _arrow(140, 160, 119, t.emerald),
+            _node_box(t, 162, 102, 108, 34, "Fetch", "Jikan API", t.emerald),
+            _arrow(272, 292, 119, t.emerald),
+            _node_box(t, 294, 102, 108, 34, "Synthesize", "AniBot UI", t.cobalt),
+            f'  <path d="M 192 136 C 192 145.5, 240 145.5, 240 136" fill="none" stroke="{t.emerald}" '
+            f'stroke-opacity="0.72" stroke-width="1.1" stroke-dasharray="2.5 2.5"/>',
+            f'  <text x="216" y="158.5" text-anchor="middle" class="mono" font-size="8.2" fill="{t.ink_muted}">'
             "LangGraph 3-node workflow · offline fallback dataset</text>",
         ]
     )

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 208" width="880" height="208" role="img" aria-label="Live GitHub Telemetry for Abdullah-dev2 (483 contributions)">
-  <title>Live GitHub Telemetry for Abdullah-dev2 (483 contributions)</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 208" width="880" height="208" role="img" aria-label="Live GitHub Telemetry for Abdullah-dev2 (485 contributions)">
+  <title>Live GitHub Telemetry for Abdullah-dev2 (485 contributions)</title>
   <style>
 .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
@@ -36,7 +36,7 @@
   <text x="22" y="60" class="mono" font-size="8.8" font-weight="600" letter-spacing="0.8" fill="#7D889C">ROLLING 12 MO</text>
   <circle cx="177" cy="56.8" r="2.7" fill="#34D399" class="sync-dot"/>
   <text x="184" y="60" class="mono" font-size="8.2" font-weight="600" fill="#34D399">SYNC</text>
-  <text x="22" y="100" class="sans tnum" font-size="37" font-weight="800" letter-spacing="-1.2" fill="#F0F3F8">483</text>
+  <text x="22" y="100" class="sans tnum" font-size="37" font-weight="800" letter-spacing="-1.2" fill="#F0F3F8">485</text>
   <text x="22" y="117" class="sans" font-size="11.2" font-weight="500" fill="#A9B3C4">total contributions</text>
   <line x1="22" y1="130" x2="205" y2="130" stroke="#253042" stroke-width="0.9"/>
 
@@ -53,7 +53,7 @@
   <line x1="248.0" y1="86.0" x2="612.0" y2="86.0" stroke="#253042" stroke-width="0.8" stroke-dasharray="3 3"/>
   <line x1="248.0" y1="126.0" x2="612.0" y2="126.0" stroke="#253042" stroke-width="0.8" stroke-dasharray="3 3"/>
   <line x1="248.0" y1="166.0" x2="612.0" y2="166.0" stroke="#36455E" stroke-width="0.9"/>
-  <polyline points="263.2,163.0 293.5,163.0 323.8,163.0 354.2,160.0 384.5,156.6 414.8,86.0 445.2,112.2 475.5,127.0 505.8,146.5 536.2,100.8 566.5,137.8 596.8,147.8" fill="none" stroke="#5B9BF0" stroke-opacity="0.34" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="263.2,163.0 293.5,163.0 323.8,163.0 354.2,160.0 384.5,156.6 414.8,86.0 445.2,112.2 475.5,127.0 505.8,146.5 536.2,100.8 566.5,137.8 596.8,146.5" fill="none" stroke="#5B9BF0" stroke-opacity="0.34" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="253.8" y="163.0" width="18.8" height="3.0" rx="1.5" fill="#212B3B" opacity="0.7"/>
   <text x="263.2" y="180.5" text-anchor="middle" class="mono" font-size="7.8" font-weight="500" fill="#7D889C">Jan</text>
   <rect x="284.1" y="163.0" width="18.8" height="3.0" rx="1.5" fill="#212B3B" opacity="0.7"/>
@@ -77,7 +77,7 @@
   <text x="536.2" y="180.5" text-anchor="middle" class="mono" font-size="7.8" font-weight="500" fill="#7D889C">Oct</text>
   <rect x="557.1" y="137.8" width="18.8" height="28.2" rx="4.2" fill="#355B8C" opacity="0.63"/>
   <text x="566.5" y="180.5" text-anchor="middle" class="mono" font-size="7.8" font-weight="500" fill="#7D889C">Nov</text>
-  <rect x="587.4" y="147.8" width="18.8" height="18.2" rx="4.2" fill="url(#currBar)" opacity="0.9"/>
+  <rect x="587.4" y="146.5" width="18.8" height="19.5" rx="4.2" fill="url(#currBar)" opacity="0.9"/>
   <text x="596.8" y="180.5" text-anchor="middle" class="mono" font-size="7.8" font-weight="600" fill="#F0F3F8">Dec</text>
 
   <!-- Right panel: public code mix -->
@@ -85,25 +85,25 @@
   <text x="858" y="60" text-anchor="end" class="mono" font-size="8.2" fill="#7D889C">Non-fork</text>
   <g clip-path="url(#langBarClip)">
     <rect x="654" y="74" width="204" height="9" fill="#1A2230"/>
-    <rect x="654.0" y="74" width="109.9" height="9" fill="#7CB3FF"/>
-    <rect x="765.4" y="74" width="58.3" height="9" fill="#5B9BF0"/>
-    <rect x="825.2" y="74" width="17.4" height="9" fill="#F0B94A"/>
-    <rect x="844.1" y="74" width="6.2" height="9" fill="#A78BFA"/>
-    <rect x="851.8" y="74" width="6.2" height="9" fill="#EC8B49"/>
+    <rect x="654.0" y="74" width="87.8" height="9" fill="#34D399"/>
+    <rect x="743.3" y="74" width="63.8" height="9" fill="#60A5FA"/>
+    <rect x="808.6" y="74" width="27.0" height="9" fill="#FBBF24"/>
+    <rect x="837.1" y="74" width="10.2" height="9" fill="#A78BFA"/>
+    <rect x="848.8" y="74" width="9.2" height="9" fill="#FB923C"/>
   </g>
-  <circle cx="658.5" cy="99.7" r="3.6" fill="#7CB3FF"/>
-  <text x="668" y="103.0" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">TypeScript</text>
-  <text x="858" y="103.0" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">53.7%</text>
-  <circle cx="658.5" cy="118.5" r="3.6" fill="#5B9BF0"/>
-  <text x="668" y="121.8" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">Python</text>
-  <text x="858" y="121.8" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">28.8%</text>
-  <circle cx="658.5" cy="137.3" r="3.6" fill="#F0B94A"/>
+  <circle cx="658.5" cy="99.7" r="3.6" fill="#34D399"/>
+  <text x="668" y="103.0" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">Python</text>
+  <text x="858" y="103.0" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">42.7%</text>
+  <circle cx="658.5" cy="118.5" r="3.6" fill="#60A5FA"/>
+  <text x="668" y="121.8" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">TypeScript</text>
+  <text x="858" y="121.8" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">31.2%</text>
+  <circle cx="658.5" cy="137.3" r="3.6" fill="#FBBF24"/>
   <text x="668" y="140.6" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">JavaScript</text>
-  <text x="858" y="140.6" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">9.1%</text>
+  <text x="858" y="140.6" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">13.6%</text>
   <circle cx="658.5" cy="156.1" r="3.6" fill="#A78BFA"/>
   <text x="668" y="159.4" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">CSS</text>
-  <text x="858" y="159.4" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">3.7%</text>
-  <circle cx="658.5" cy="174.9" r="3.6" fill="#EC8B49"/>
+  <text x="858" y="159.4" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">5.6%</text>
+  <circle cx="658.5" cy="174.9" r="3.6" fill="#FB923C"/>
   <text x="668" y="178.2" class="sans" font-size="10.8" font-weight="500" fill="#F0F3F8">Jupyter Notebook</text>
-  <text x="858" y="178.2" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">3.0%</text>
+  <text x="858" y="178.2" text-anchor="end" class="mono tnum" font-size="9.8" font-weight="600" fill="#A9B3C4">4.4%</text>
 </svg>

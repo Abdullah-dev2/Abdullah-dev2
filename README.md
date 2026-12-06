@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<a href="https://abdullahhussien.me" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Abdullah Hussien — AI Engineer at Adwat, Cairo, Egypt. AI systems built to perform in production." src="./assets/hero-light.svg" width="100%" />
-  </picture>
-</a>
-
-<br />
+<p align="center">
+  <a href="https://abdullahhussien.me" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Abdullah Hussien — AI Engineer at Adwat, Cairo, Egypt. AI systems built to perform in production." src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
 <!-- ACTION PILLS -->
 <p align="center">
@@ -39,16 +39,14 @@
 </p>
 
 <p align="center">
-  <a href="https://abdullahhussien.me/#work" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-seazera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-seazera-light.svg" /><img alt="SeaZera — Fish Disease Detection (YOLO 93.6% mAP, ResNet50 84%, U-Net 0.858 Dice)" src="./assets/project-seazera-light.svg" width="48.8%" /></picture></a>&nbsp;<a href="https://github.com/Abdullah-dev2/Anime-Recommendation-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-anibot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-anibot-light.svg" /><img alt="AniBot — AI Anime Recommender (FastAPI, LangGraph, React, Docker)" src="./assets/project-anibot-light.svg" width="48.8%" /></picture></a>
+  <a href="https://abdullahhussien.me/#work" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-seazera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-seazera-light.svg" /><img alt="SeaZera — Fish Disease Detection (YOLO 93.6% mAP, ResNet50 84%, U-Net 0.858 Dice)" src="./assets/project-seazera-light.svg" width="48.9%" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Abdullah-dev2/Anime-Recommendation-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-anibot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-anibot-light.svg" /><img alt="AniBot — AI Anime Recommender (FastAPI, LangGraph, React, Docker)" src="./assets/project-anibot-light.svg" width="48.9%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abdullah-dev2/Medical-Chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-medical-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-medical-light.svg" /><img alt="Medical AI Chatbot (RAG with LangChain, Pinecone, Flask, Docker on AWS)" src="./assets/project-medical-light.svg" width="48.8%" /></picture></a>&nbsp;<a href="https://github.com/Abdullah-dev2/YOLO_MODEL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gesture-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-gesture-light.svg" /><img alt="Hand Gesture Recognition System — Published YOLOv5 Research (10 live OS controls)" src="./assets/project-gesture-light.svg" width="48.8%" /></picture></a>
+  <a href="https://github.com/Abdullah-dev2/Medical-Chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-medical-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-medical-light.svg" /><img alt="Medical AI Chatbot (RAG with LangChain, Pinecone, Flask, Docker on AWS)" src="./assets/project-medical-light.svg" width="48.9%" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Abdullah-dev2/YOLO_MODEL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gesture-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-gesture-light.svg" /><img alt="Hand Gesture Recognition System — Published YOLOv5 Research (10 live OS controls)" src="./assets/project-gesture-light.svg" width="48.9%" /></picture></a>
 </p>
 
-<sub>Live demos: <a href="https://huggingface.co/spaces/Orsted0/Anime-recommender">AniBot on Hugging Face Spaces ↗</a> &nbsp;·&nbsp; <a href="https://abdullahhussien.me/#work">Interactive SeaZera &amp; Gesture simulators on abdullahhussien.me ↗</a></sub>
-
-<br /><br />
+<p align="center"><sub>Live demos: <a href="https://huggingface.co/spaces/Orsted0/Anime-recommender">AniBot on Hugging Face Spaces ↗</a> &nbsp;·&nbsp; <a href="https://abdullahhussien.me/#work">Interactive SeaZera &amp; Gesture simulators on abdullahhussien.me ↗</a></sub></p>
 
 <!-- 03 / ENGINEERING STACK -->
 <p align="center">

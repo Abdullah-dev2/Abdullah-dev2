@@ -113,23 +113,23 @@ THEMES: dict[str, Theme] = {
 # Refined editorial language swatches tuned for contrast on both themes
 LANG_COLORS: dict[str, dict[str, str]] = {
     "light": {
-        "Python": "#1B4D7E",
-        "TypeScript": "#2563EB",
+        "Python": "#13734F",
+        "TypeScript": "#1D4ED8",
         "JavaScript": "#C2820A",
-        "Jupyter Notebook": "#B84A14",
+        "Jupyter Notebook": "#C2410C",
         "CSS": "#6D4C9E",
         "HTML": "#7D293E",
-        "Dockerfile": "#13734F",
+        "Dockerfile": "#0E7490",
         "Shell": "#475569",
     },
     "dark": {
-        "Python": "#5B9BF0",
-        "TypeScript": "#7CB3FF",
-        "JavaScript": "#F0B94A",
-        "Jupyter Notebook": "#EC8B49",
+        "Python": "#34D399",
+        "TypeScript": "#60A5FA",
+        "JavaScript": "#FBBF24",
+        "Jupyter Notebook": "#FB923C",
         "CSS": "#A78BFA",
         "HTML": "#E5738F",
-        "Dockerfile": "#34D399",
+        "Dockerfile": "#2DD4BF",
         "Shell": "#94A3B8",
     },
 }

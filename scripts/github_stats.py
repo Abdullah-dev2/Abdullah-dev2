@@ -185,9 +185,9 @@ def fetch_live_stats(token: str, username: str = DEFAULT_USERNAME, timeout: int 
 
 
 def save_stats(stats: dict[str, Any], path: Path) -> None:
-    """Persist telemetry snapshot as formatted JSON with trailing newline."""
+    """Persist telemetry snapshot as formatted JSON with trailing LF newline."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def load_cached_stats(path: Path) -> dict[str, Any]:
