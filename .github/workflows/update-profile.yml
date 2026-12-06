@@ -1,19 +1,20 @@
-name: Update Profile Terminal
+name: Update 3D Commit Terrain
 
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    # Daily refresh at 06:00 UTC
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-profile-terminal
+  group: update-3d-terrain
   cancel-in-progress: true
 
 jobs:
-  update:
+  render:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,22 +23,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh terminal SVGs
+      - name: Fetch GraphQL calendar and render 3D isometric terrain SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/update_profile.py --refresh
+        run: python scripts/isometric_terrain.py --refresh
 
-      - name: Run unit tests
+      - name: Verify 3D projection, bounds, and Camo safety
         run: python -m unittest discover -s tests -v
 
-      - name: Commit changes if updated
+      - name: Commit updated terrain if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet assets/ data/stats.json; then
-            echo "No updates."
+          if git diff --quiet assets/ data/calendar.json; then
+            echo "No terrain changes."
             exit 0
           fi
-          git add assets/ data/stats.json
-          git commit -m "chore: refresh live terminal stats"
+          git add assets/ data/calendar.json
+          git commit -m "chore: update 3d isometric commit terrain"
           git push
