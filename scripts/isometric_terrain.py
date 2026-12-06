@@ -364,8 +364,8 @@ def render_terrain_svg(calendar_data: dict[str, Any], palette: TerrainPalette) -
         return ambient + diffuse * max(0.0, normal.dot(light))
 
     i_top = lambert(n_top, 0.62, 0.46)
-    i_side = lambert(n_side, 0.50, 0.36)
-    i_front = lambert(n_front, 0.42, 0.28)
+    i_side = lambert(n_side, 0.54 if palette.mode == "dark" else 0.50, 0.36)
+    i_front = lambert(n_front, 0.48 if palette.mode == "dark" else 0.42, 0.28)
 
     # Compute exact projected bounding box of plinth + shadow + month row + max tower height
     plinth_pad = 0.85

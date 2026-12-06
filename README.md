@@ -43,7 +43,7 @@ AI engineer in Cairo on the AI & Data team at **Adwat**. I work on recommendatio
 - **Backend & MLOps:** FastAPI, gRPC, MLflow, Redis, PostgreSQL, SQLite, Pinecone, AWS, Docker, CI/CD, Linux
 - **Frontend & testing:** React, Next.js, Tailwind CSS, Vitest, Playwright
 
-**Highlights:** 7th place at ECPC · 400+ students mentored (iSchool, Hash Plus) · Best Head 2025 (MLSA) · DEPI Top Achiever · B.Sc. AI (2021-2025)
+**Highlights:** 7th place at ECPC · 400+ students mentored (iSchool, Hash Plus) · Best Head 2025 (MLSA) · DEPI Top Achiever · B.Sc. AI '25
 
 <details>
 <summary>Experience &amp; certifications</summary>
