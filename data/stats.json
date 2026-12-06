@@ -1,9 +1,9 @@
 {
   "username": "Abdullah-dev2",
   "synced_date": "2026-12-06",
-  "total_contributions": 476,
+  "total_contributions": 477,
   "active_days": 94,
-  "public_projects": 6,
+  "public_projects": 4,
   "peak_month": {
     "key": "2026-06",
     "label": "Jun",
@@ -68,24 +68,24 @@
     {
       "key": "2026-12",
       "label": "Dec",
-      "count": 20
+      "count": 21
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 471180,
-      "percent": 53.0
+      "percent": 53.7
     },
     {
       "name": "Python",
       "bytes": 252209,
-      "percent": 28.4
+      "percent": 28.8
     },
     {
       "name": "JavaScript",
       "bytes": 80199,
-      "percent": 9.0
+      "percent": 9.1
     },
     {
       "name": "CSS",
@@ -95,7 +95,7 @@
     {
       "name": "Jupyter Notebook",
       "bytes": 26131,
-      "percent": 2.9
+      "percent": 3.0
     }
   ]
 }
