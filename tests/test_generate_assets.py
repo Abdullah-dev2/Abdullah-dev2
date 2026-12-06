@@ -48,5 +48,119 @@ class TestPaletteAndSvgUtils(unittest.TestCase):
         self.assertIn("prefers-reduced-motion: reduce", raw)
 
 
+SAMPLE_GRAPHQL_PAYLOAD = {
+    "data": {
+        "user": {
+            "contributionsCollection": {
+                "contributionCalendar": {
+                    "totalContributions": 474,
+                    "weeks": [
+                        {
+                            "contributionDays": [
+                                {"date": "2025-12-10", "contributionCount": 3},
+                                {"date": "2026-01-05", "contributionCount": 12},
+                                {"date": "2026-02-14", "contributionCount": 0},
+                                {"date": "2026-03-08", "contributionCount": 40},
+                                {"date": "2026-04-02", "contributionCount": 25},
+                                {"date": "2026-05-19", "contributionCount": 110},
+                                {"date": "2026-05-20", "contributionCount": 14},
+                                {"date": "2026-06-11", "contributionCount": 30},
+                                {"date": "2026-07-02", "contributionCount": 55},
+                                {"date": "2026-08-18", "contributionCount": 18},
+                                {"date": "2026-09-09", "contributionCount": 22},
+                                {"date": "2026-10-29", "contributionCount": 45},
+                                {"date": "2026-11-05", "contributionCount": 60},
+                                {"date": "2026-12-06", "contributionCount": 40},
+                            ]
+                        }
+                    ],
+                }
+            },
+            "repositories": {
+                "nodes": [
+                    {
+                        "name": "Abdullah-dev2.github.io",
+                        "isPrivate": False,
+                        "isFork": False,
+                        "languages": {
+                            "edges": [
+                                {"size": 600, "node": {"name": "TypeScript"}},
+                                {"size": 100, "node": {"name": "CSS"}},
+                            ]
+                        },
+                    },
+                    {
+                        "name": "Anime-Recommendation-System",
+                        "isPrivate": False,
+                        "isFork": False,
+                        "languages": {
+                            "edges": [
+                                {"size": 300, "node": {"name": "Python"}},
+                            ]
+                        },
+                    },
+                    {
+                        "name": "Abdullah-dev2",
+                        "isPrivate": False,
+                        "isFork": False,
+                        "languages": {
+                            "edges": [{"size": 99999, "node": {"name": "Python"}}]
+                        },
+                    },
+                    {
+                        "name": "secret-private-game",
+                        "isPrivate": True,
+                        "isFork": False,
+                        "languages": {
+                            "edges": [{"size": 99999, "node": {"name": "Lua"}}]
+                        },
+                    },
+                    {
+                        "name": "some-forked-lib",
+                        "isPrivate": False,
+                        "isFork": True,
+                        "languages": {
+                            "edges": [{"size": 99999, "node": {"name": "Rust"}}]
+                        },
+                    },
+                ]
+            },
+        }
+    }
+}
+
+
+class TestGithubStats(unittest.TestCase):
+    def test_aggregate_excludes_private_forks_and_profile_repo(self) -> None:
+        from scripts.github_stats import aggregate_stats
+
+        stats = aggregate_stats(SAMPLE_GRAPHQL_PAYLOAD, username="Abdullah-dev2", synced_date="2026-12-06")
+        self.assertEqual(stats["total_contributions"], 474)
+        self.assertEqual(stats["public_projects"], 2)
+        self.assertEqual(stats["active_days"], 13)
+        self.assertEqual(stats["peak_month"], {"key": "2026-05", "label": "May", "count": 124})
+        self.assertEqual(len(stats["monthly_contributions"]), 12)
+        self.assertEqual(stats["monthly_contributions"][0]["key"], "2026-01")
+        self.assertEqual(stats["monthly_contributions"][-1]["key"], "2026-12")
+
+        lang_names = [entry["name"] for entry in stats["languages"]]
+        self.assertEqual(lang_names, ["TypeScript", "Python", "CSS"])
+        self.assertNotIn("Lua", lang_names)
+        self.assertNotIn("Rust", lang_names)
+        self.assertAlmostEqual(stats["languages"][0]["percent"], 60.0, places=1)
+        self.assertAlmostEqual(stats["languages"][1]["percent"], 30.0, places=1)
+        self.assertAlmostEqual(stats["languages"][2]["percent"], 10.0, places=1)
+
+    def test_save_and_load_cached_stats_roundtrip(self) -> None:
+        from scripts.github_stats import aggregate_stats, load_cached_stats, save_stats
+
+        stats = aggregate_stats(SAMPLE_GRAPHQL_PAYLOAD, username="Abdullah-dev2", synced_date="2026-12-06")
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "stats.json"
+            save_stats(stats, target)
+            loaded = load_cached_stats(target)
+        self.assertEqual(loaded, stats)
+
+
 if __name__ == "__main__":
     unittest.main()
