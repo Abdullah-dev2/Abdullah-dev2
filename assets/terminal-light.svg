@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" role="img" aria-label="Abdullah Hussien — AI Engineer terminal profile">
+  <title>Abdullah Hussien — AI Engineer at Adwat (Terminal Profile)</title>
+  <style>
+    text, tspan {
+      font-family: 'JetBrains Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, Monaco, 'Liberation Mono', monospace;
+      white-space: pre;
+    }
+    .txt { fill: #1f2328; }
+    .mut { fill: #57606a; }
+    .dot { fill: #afb8c1; }
+    .hd  { fill: #0550ae; }
+    .key { fill: #953800; }
+    .val { fill: #0a3069; }
+    .grn { fill: #1a7f37; }
+    .em-top  { fill: #0969da; }
+    .em-mid  { fill: #1b4d7e; }
+    .em-core { fill: #1a7f37; }
+    .em-base { fill: #54aeff; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    @keyframes blink {
+      0%, 54% { opacity: 1; }
+      55%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none !important; opacity: 1; }
+    }
+  </style>
+  <defs>
+    <clipPath id="termClip">
+      <rect x="0.5" y="0.5" width="919" height="455" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- GitHub Primer terminal surface -->
+  <rect x="0.5" y="0.5" width="919" height="455" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <g clip-path="url(#termClip)">
+    <rect x="0" y="0" width="920" height="34" fill="#eaeef2"/>
+    <line x1="0" y1="34.5" x2="920" y2="34.5" stroke="#d0d7de" stroke-width="1"/>
+  </g>
+
+  <!-- Subtle window controls + title -->
+  <circle cx="20" cy="17" r="5" fill="#cf222e" fill-opacity="0.78"/>
+  <circle cx="38" cy="17" r="5" fill="#bf8700" fill-opacity="0.78"/>
+  <circle cx="56" cy="17" r="5" fill="#1a7f37" fill-opacity="0.78"/>
+  <text x="460" y="21" text-anchor="middle" font-size="11.5" class="mut">abdullah@cairo: ~</text>
+  <text x="902" y="21" text-anchor="end" font-size="10.5" class="mut">synced 2026-12-06</text>
+
+  <!-- Vertical column separator -->
+  <line x1="340" y1="52" x2="340" y2="436" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Left column: shell command + ASCII monogram emblem + classic ANSI palette -->
+  <text x="26" y="64" font-size="12.5"><tspan class="grn">$</tspan> <tspan class="txt">neofetch</tspan> <tspan class="hd">--profile</tspan></text>
+  <text font-size="13.0" xml:space="preserve">
+    <tspan x="60" y="104" class="em-top">            ..              </tspan>
+    <tspan x="60" y="120" class="em-top">           /::\             </tspan>
+    <tspan x="60" y="136" class="em-top">          /::::\            </tspan>
+    <tspan x="60" y="152" class="em-top">         /::::::\           </tspan>
+    <tspan x="60" y="168" class="em-top">        /:::/\:::\          </tspan>
+    <tspan x="60" y="184" class="em-mid">       /:::/  \:::\         </tspan>
+    <tspan x="60" y="200" class="em-mid">      /:::/    \:::\        </tspan>
+    <tspan x="60" y="216" class="em-core">     /:::/  /\  \:::\       </tspan>
+    <tspan x="60" y="232" class="em-core">    /:::/  /::\  \:::\      </tspan>
+    <tspan x="60" y="248" class="em-core">   /:::/  /____\  \:::\     </tspan>
+    <tspan x="60" y="264" class="em-mid">  /:::/   ______   \:::\    </tspan>
+    <tspan x="60" y="280" class="em-mid"> /:::/   /::::::\   \:::\   </tspan>
+    <tspan x="60" y="296" class="em-base">/:::/   /::/  \::\   \:::\  </tspan>
+    <tspan x="60" y="312" class="em-base">/___/   /__/    \__\   \___\</tspan>
+    <tspan x="60" y="328" class="em-base">\   \   \  \    /  /   /   /</tspan>
+    <tspan x="60" y="344" class="em-base"> \___\   \__\  /__/   /___/ </tspan>
+  </text>
+  <text x="172" y="381" text-anchor="middle" font-size="11.5" class="hd" font-weight="600">abdullahhussien.me</text>
+  <rect x="64" y="394" width="23" height="12" rx="2.5" fill="#6e7781"/>
+  <rect x="91" y="394" width="23" height="12" rx="2.5" fill="#cf222e"/>
+  <rect x="118" y="394" width="23" height="12" rx="2.5" fill="#1a7f37"/>
+  <rect x="145" y="394" width="23" height="12" rx="2.5" fill="#9a6700"/>
+  <rect x="172" y="394" width="23" height="12" rx="2.5" fill="#0969da"/>
+  <rect x="199" y="394" width="23" height="12" rx="2.5" fill="#8250df"/>
+  <rect x="226" y="394" width="23" height="12" rx="2.5" fill="#1b7c83"/>
+  <rect x="253" y="394" width="23" height="12" rx="2.5" fill="#24292f"/>
+  <text x="26" y="435" font-size="12.2"><tspan class="grn">abdullah@cairo</tspan><tspan class="mut">:~$ </tspan><tspan class="grn cursor">█</tspan></text>
+
+  <!-- Right column: aligned neofetch system readout -->
+  <text font-size="13.2" xml:space="preserve">
+    <tspan x="364" y="64"><tspan class="grn" font-weight="700">abdullah</tspan><tspan class="mut">@</tspan><tspan class="hd" font-weight="700">cairo</tspan> <tspan class="dot">───────────────────────────────────────────</tspan></tspan>
+    <tspan x="364" y="86"><tspan class="key">Role</tspan><tspan class="mut">:</tspan> <tspan class="dot">....................</tspan> <tspan class="val">AI Engineer @ Adwat (AI &amp; Data)</tspan></tspan>
+    <tspan x="364" y="106"><tspan class="key">Location</tspan><tspan class="mut">:</tspan> <tspan class="dot">.................</tspan> <tspan class="val">Cairo, Egypt (Remote / Hybrid)</tspan></tspan>
+    <tspan x="364" y="126"><tspan class="key">Education</tspan><tspan class="mut">:</tspan> <tspan class="dot">................</tspan> <tspan class="val">B.Sc. AI, Kafr El-Sheikh Univ.</tspan></tspan>
+    <tspan x="364" y="146"><tspan class="key">Focus</tspan><tspan class="mut">:</tspan> <tspan class="dot">...................</tspan> <tspan class="val">LLMs, RecSys, Search, Evals, CV</tspan></tspan>
+    <tspan x="364" y="178"><tspan class="hd">─ Production (Adwat) </tspan><tspan class="dot">─────────────────────────────────────</tspan></tspan>
+    <tspan x="364" y="200"><tspan class="key">Latency</tspan><tspan class="mut">:</tspan> <tspan class="dot">.......................</tspan> <tspan class="val">230ms -&gt; 4.6ms p50</tspan>  <tspan class="grn">[50x]</tspan></tspan>
+    <tspan x="364" y="220"><tspan class="key">Throughput</tspan><tspan class="mut">:</tspan> <tspan class="dot">....................</tspan> <tspan class="val">16.5 -&gt; 214 req/s</tspan>  <tspan class="grn">[peak]</tspan></tspan>
+    <tspan x="364" y="240"><tspan class="key">Warm Retrains</tspan><tspan class="mut">:</tspan> <tspan class="dot">...............</tspan> <tspan class="grn">37x faster</tspan>  <tspan class="mut">[cached embeds]</tspan></tspan>
+    <tspan x="364" y="260"><tspan class="key">LLM Spend</tspan><tspan class="mut">:</tspan> <tspan class="dot">..............</tspan> <tspan class="grn">3.6-4.1x lower</tspan>  <tspan class="mut">[$0.83 -&gt; $0.50]</tspan></tspan>
+    <tspan x="364" y="280"><tspan class="key">Test Suite</tspan><tspan class="mut">:</tspan> <tspan class="dot">...................</tspan> <tspan class="grn">~2,000 tests</tspan>  <tspan class="mut">[95% ML cov]</tspan></tspan>
+    <tspan x="364" y="312"><tspan class="hd">─ Milestones &amp; GitHub </tspan><tspan class="dot">────────────────────────────────────</tspan></tspan>
+    <tspan x="364" y="334"><tspan class="key">ECPC</tspan><tspan class="mut">:</tspan> <tspan class="dot">......................</tspan> <tspan class="val">7th Place (Competitive Prog.)</tspan></tspan>
+    <tspan x="364" y="354"><tspan class="key">Mentored</tspan><tspan class="mut">:</tspan> <tspan class="dot">.................</tspan> <tspan class="val">400+ students (iSchool, Hash+)</tspan></tspan>
+    <tspan x="364" y="374"><tspan class="key">Honors</tspan><tspan class="mut">:</tspan> <tspan class="dot">...................</tspan> <tspan class="val">Best Head MLSA · DEPI Achiever</tspan></tspan>
+    <tspan x="364" y="394"><tspan class="key">Contributions</tspan><tspan class="mut">:</tspan> <tspan class="dot">.............</tspan> <tspan class="val">489 (12 mo)</tspan>  <tspan class="grn">[94 active days]</tspan></tspan>
+    <tspan x="364" y="414"><tspan class="key">Public Repos</tspan><tspan class="mut">:</tspan> <tspan class="dot">...............</tspan> <tspan class="val">4 projects</tspan>  <tspan class="grn">[Python, TS, JS]</tspan></tspan>
+  </text>
+  <text x="364" y="435" font-size="10.5" class="mut">Internal Adwat architectures omitted · resume &amp; demos linked below</text>
+</svg>
