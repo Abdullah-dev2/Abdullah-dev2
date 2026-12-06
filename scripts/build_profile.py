@@ -771,8 +771,8 @@ def _render_embeddings_micro(theme: Theme, ox: float, oy: float) -> str:
 
     clusters = [
         (ox + 56.0, oy + 31.0, theme.c_embed, "serum", "سيروم"),
-        (ox + 148.0, oy + 31.0, theme.c_data, "price", "سعر"),
-        (ox + 102.0, oy + 78.0, theme.c_eval, "photo", "صورة"),
+        (ox + 141.0, oy + 31.0, theme.c_data, "price", "سعر"),
+        (ox + 100.0, oy + 78.0, theme.c_eval, "photo", "صورة"),
     ]
     for clx, cly, col, en, ar in clusters:
         # Cluster ring
