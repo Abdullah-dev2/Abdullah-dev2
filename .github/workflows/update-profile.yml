@@ -1,0 +1,46 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    # Weekly refresh every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-telemetry
+  cancel-in-progress: true
+
+jobs:
+  refresh-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh telemetry snapshot and dual-theme SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_assets.py --refresh
+
+      - name: Verify generated SVG safety and README links
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit updated assets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet assets/ data/stats.json; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
+          git add assets/ data/stats.json
+          git commit -m "chore: refresh weekly GitHub telemetry SVGs"
+          git push
