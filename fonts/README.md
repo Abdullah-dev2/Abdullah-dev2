@@ -1,5 +1,7 @@
-# Embedded Portfolio Fonts
+# Embedded Fonts
 
-Latin-subset WOFF2 builds of **Bricolage Grotesque** (600, 800), **DM Sans** (400, 600), and **JetBrains Mono** (400, 500) — matching `https://abdullahhussien.me` — embedded as Base64 `@font-face` data URIs inside the profile SVGs by `scripts/build_profile.py`.
+Latin-subset WOFF2 webfonts bundled for deterministic, zero-network SVG rendering inside GitHub's Camo image proxy, matching the typography of `https://abdullahhussien.me`:
 
-All three typefaces are licensed under the **SIL Open Font License 1.1** (https://openfontlicense.org).
+- **Instrument Serif** (Regular 400 & Italic 400) — SIL Open Font License 1.1
+- **Instrument Sans** (Variable 400–700) — SIL Open Font License 1.1
+- **JetBrains Mono** (Regular 400 & Medium 500) — SIL Open Font License 1.1

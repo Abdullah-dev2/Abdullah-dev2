@@ -1,52 +1,55 @@
-<div align="center">
-<a href="https://abdullahhussien.me" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" /><img src="./assets/masthead-light.svg" width="100%" alt="Abdullah Hussien — AI Engineer at Adwat, Cairo. 50x lower p50 latency, 37x faster warm retrains, 4.1x lower LLM cost, ~2k automated tests." /></picture></a>
-</div>
+<a href="https://abdullahhussien.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/network-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/network-hero-light.svg" />
+    <img alt="Abdullah Hussien — AI Engineer. Five-layer neural pipeline from Data to Production." src="./assets/network-hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
 <p align="center">
-  <samp><a href="https://abdullahhussien.me">abdullahhussien.me</a> &nbsp;/&nbsp; <a href="https://abdullahhussien.me/resume.pdf">resume</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/abdullah-hussein-0a7334258">linkedin</a> &nbsp;/&nbsp; <a href="https://huggingface.co/Orsted0">huggingface</a> &nbsp;/&nbsp; <a href="mailto:abdullahhussien200377@gmail.com">email</a></samp>
+  <a href="https://abdullahhussien.me"><strong>abdullahhussien.me</strong> ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://abdullahhussien.me/resume.pdf"><strong>Résumé (PDF)</strong> ↓</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdullah-hussein-0a7334258">LinkedIn ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://huggingface.co/Orsted0">Hugging Face ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:abdullahhussien200377@gmail.com">abdullahhussien200377@gmail.com</a>
 </p>
 
-Currently on the AI & Data team at **Adwat** in Cairo, building recommendation pipelines, semantic matching, LLM document workflows, and Arabic LLM evaluation benchmarks. Previously completed a B.Sc. in Artificial Intelligence at Kafr El-Sheikh University, placed **7th at ECPC**, and taught Python and computer vision to **400+ students** across iSchool and Hash Plus. Open to remote, hybrid, and relocation roles. *(Internal Adwat architectures are kept private; further scope is in my [resume](https://abdullahhussien.me/resume.pdf).)*
+<a href="https://abdullahhussien.me/#chapter-data">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-chapters-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-chapters-light.svg" />
+    <img alt="Pipeline chapters: Embeddings 37x faster retrains, SeaZera 93.6% mAP and 0.858 Dice, Evaluation 4.1x lower LLM cost and ~2,000 tests, Production 50x faster p50 serving at 214 req/s." src="./assets/pipeline-chapters-dark.svg" width="100%" />
+  </picture>
+</a>
 
-### Selected work
+### Now — AI Engineer · Adwat (`AI & Data team · Cairo`)
 
-<div align="center">
-<a href="https://abdullahhussien.me/#work" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-seazera-dark.svg" /><img src="./assets/project-seazera-light.svg" width="50%" alt="SeaZera — 3-stage aquaculture computer vision pipeline (93.6% mAP, 0.858 Dice)" /></picture></a><a href="https://github.com/Abdullah-dev2/Anime-Recommendation-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-anibot-dark.svg" /><img src="./assets/project-anibot-light.svg" width="50%" alt="AniBot — Conversational AI anime recommender on LangGraph, live on HF Spaces" /></picture></a><br>
-<a href="https://github.com/Abdullah-dev2/Medical-Chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-medical-dark.svg" /><img src="./assets/project-medical-light.svg" width="50%" alt="Medical AI Chatbot — RAG pipeline with Pinecone deployed on AWS" /></picture></a><a href="https://github.com/Abdullah-dev2/YOLO_MODEL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gesture-dark.svg" /><img src="./assets/project-gesture-light.svg" width="50%" alt="Hand Gesture Control — Published YOLOv5 webcam research" /></picture></a>
-</div>
+Shipping Python ML services behind REST and gRPC with Docker and CI, benchmarked against baselines before release. Open to remote, hybrid, or relocation.
 
-<div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cadence-dark.svg" /><img src="./assets/cadence-light.svg" width="100%" alt="Daily-synced 52-week GitHub contribution cadence and public code mix" /></picture>
-</div>
+- **Recommendation engine rewrite** — Co-led splitting inference and training (`FastAPI`, `gRPC`, `Redis Streams`, `MLflow`, `Docker`). Cut p50 latency **50×** (`230 → 4.6 ms`), raised peak throughput to **214 req/s**, moved search from TF-IDF to multilingual Gemini embeddings (`AR + EN`, **37×** faster warm retrains), and expanded coverage to **~2,000 tests** (`95%`).
+- **LLM Council v2** — Multi-model ranking, PDF RAG, and parallel cited web research streamed to React (`Claude`, `GPT`, `Gemini`, `LangSmith`). Benchmarked a single chairman matching council quality at **3.6–4.1×** lower cost; prompt caching cut session cost `~22%` and long-PDF reports `$0.83 → $0.50` (`800+` tests).
+- **NEO — Arabic LLM evaluation** — Built the Qwen evaluation suite across **18** Saudi-dialect slices, Arabic MMLU, XNLI, and HumanEval `pass@1` with PEFT/LoRA on `lm-evaluation-harness`.
+- **AI agents & platform UI** — Shipped 3 e-commerce LLM agents (price monitoring, Gemini image/watermark audit, aftercare recs) and the React 19 / TypeScript AI platform frontend (RTL, model registry, rollback, `660` unit + `135` E2E tests).
 
-### Core stack
+### Selected Work
 
-- **Languages & data:** Python, SQL, TypeScript, Pandas, NumPy, Sentence Transformers
-- **LLMs & agents:** Claude, GPT & Gemini APIs, RAG, tool use, prompt caching, LangChain, LangGraph, LangSmith
-- **Fine-tuning & eval:** PEFT / LoRA, lm-evaluation-harness, LightEval, quality-vs-cost benchmarking
-- **ML & vision:** PyTorch, TensorFlow, scikit-learn, recommender systems, YOLO, OpenCV, U&#8209;Net, ResNet
-- **Backend & MLOps:** FastAPI, gRPC, MLflow, Redis, PostgreSQL, SQLite, Pinecone, AWS, Docker, CI/CD, Linux
-- **Frontend & testing:** React, Next.js, Tailwind CSS, Vitest, Playwright
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **SeaZera** | 3-stage aquaculture CV pipeline: YOLO finds the fish (`93.6% mAP@0.5`), ResNet50 classifies disease (`84%`), U&#8209;Net segments lesions (`0.858` Dice). | `PyTorch` `YOLO` `ResNet50` `U‑Net` `OpenCV` | [Interactive chapter ↗](https://abdullahhussien.me/#chapter-models) |
+| **AniBot** | 3-step LangGraph conversational recommender turning free-text mood into live Jikan catalog search with offline fallback. | `FastAPI` `LangGraph` `React` `Docker` | [Live demo ↗](https://huggingface.co/spaces/Orsted0/Anime-recommender) · [Source ↗](https://github.com/Abdullah-dev2/Anime-Recommendation-System) |
+| **Medical RAG Assistant** | Answers medical questions from indexed PDF literature instead of model memory, containerized on AWS. | `LangChain` `Pinecone` `Flask` `AWS` | [Source ↗](https://github.com/Abdullah-dev2/Medical-Chatbot) |
+| **Hand Gesture Control** | Published YOLOv5 computer-vision research mapping 10 real-time webcam gestures to desktop controls. | `PyTorch` `YOLOv5` `OpenCV` | [Source ↗](https://github.com/Abdullah-dev2/YOLO_MODEL) |
 
-<details>
-<summary>Experience, honors &amp; certifications</summary>
+**Stack** — `Python` · `PyTorch` · `FastAPI` · `gRPC` · `LangGraph` · `LangChain` · `PEFT/LoRA` · `lm-evaluation-harness` · `MLflow` · `Pinecone` · `Redis` · `Docker` · `AWS` · `TypeScript` · `React`
 
-<br />
+**Background** — Taught **400+** students Python and computer vision (`iSchool`, `Hash Plus`) · B.Sc. Artificial Intelligence, Kafr El-Sheikh University (`2021–2025`) · **7th Place ECPC** · **Best Head 2025 (MLSA)** · **Top Achiever Nationwide (DEPI)**
 
-**Experience**
-- **AI Engineer, Adwat (AI & Data Team)** *(May 2026 - Present, Cairo)*: Co-led recommendation engine rewrite (owning the training pipeline), semantic matching, LLM document workflows, Arabic LLM evaluation suite, Python APIs, and bilingual React interfaces.
-- **English Coding Instructor, iSchool** *(Dec 2025 - May 2026, Remote)*: Taught programming fundamentals and game development to 200+ students in 1-on-1 English sessions.
-- **AI / Computer Vision Instructor, Hash Plus** *(Jun 2025 - Oct 2025, Egypt)*: Taught 200+ students to build computer vision models from scratch and mentored university ML projects.
-
-**Honors & education**
-- **B.Sc. in Artificial Intelligence**, Kafr El-Sheikh University *(2021 - 2025)*
-- **7th Place**, Egyptian Collegiate Programming Contest (ECPC)
-- **Best Head 2025**, Microsoft Learn Student Ambassadors · **Top Achiever**, Digital Egypt Pioneers Initiative (DEPI)
-
-**Certifications**
-- Machine Learning Specialization (Andrew Ng, Stanford Online)
-- Deep Learning Specialization (Andrew Ng)
-- Generative AI Track & IBM Data Science Track (DEPI)
-- Huawei Artificial Intelligence Course (Huawei ICT Academy)
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/signal-footer-light.svg" />
+  <img alt="Public GitHub activity pulse" src="./assets/signal-footer-dark.svg" width="100%" />
+</picture>

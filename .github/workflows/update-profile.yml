@@ -1,4 +1,4 @@
-name: Refresh Monograph Profile SVGs
+name: Refresh Inside-the-Network Profile SVGs
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh-monograph-profile
+  group: refresh-network-profile
   cancel-in-progress: true
 
 jobs:
@@ -39,5 +39,5 @@ jobs:
             exit 0
           fi
           git add assets/ data/telemetry.json
-          git commit -m "chore: refresh daily monograph cadence telemetry"
+          git commit -m "chore: refresh daily public GitHub pulse"
           git push
