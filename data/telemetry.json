@@ -1,13 +1,13 @@
 {
   "username": "Abdullah-dev2",
-  "synced_date": "2026-12-06",
-  "total_contributions": 498,
-  "active_days": 91,
-  "peak_day": 42,
+  "synced_date": "2026-12-07",
+  "total_contributions": 516,
+  "active_days": 92,
+  "peak_day": 55,
   "peak_week": {
-    "date": "2026-10-25",
-    "month": "Oct",
-    "count": 54
+    "date": "2026-12-06",
+    "month": "Dec",
+    "count": 60
   },
   "public_projects": 4,
   "weekly_counts": [
@@ -269,29 +269,29 @@
     {
       "date": "2026-12-06",
       "month": "Dec",
-      "count": 42
+      "count": 60
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "bytes": 252209,
-      "percent": 50.2
+      "name": "TypeScript",
+      "bytes": 312707,
+      "percent": 42.9
     },
     {
-      "name": "TypeScript",
-      "bytes": 95774,
-      "percent": 19.1
+      "name": "Python",
+      "bytes": 252209,
+      "percent": 34.6
     },
     {
       "name": "JavaScript",
-      "bytes": 80199,
-      "percent": 16.0
+      "bytes": 84495,
+      "percent": 11.6
     },
     {
       "name": "CSS",
-      "bytes": 32512,
-      "percent": 6.5
+      "bytes": 39787,
+      "percent": 5.5
     }
   ]
 }
